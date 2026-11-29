@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/soch-ship-it/soloknuckle/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/soch-ship-it/soloknuckle/ci.yml?branch=main&label=CI" alt="CI status"></a>
+  <a href="https://github.com/z99wE/soloknuckle/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/z99wE/soloknuckle/ci.yml?branch=main&label=CI" alt="CI status"></a>
   <a href="https://www.npmjs.com/package/soloknuckle"><img src="https://img.shields.io/npm/v/soloknuckle" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/soloknuckle"><img src="https://img.shields.io/npm/dm/soloknuckle" alt="npm downloads"></a>
   <img src="https://img.shields.io/badge/tests-511%20passing-brightgreen" alt="511 tests passing">
@@ -596,7 +596,7 @@ npm update soloknuckle --save-dev
 Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for setup:
 
 ```bash
-git clone https://github.com/soch-ship-it/soloknuckle.git
+git clone https://github.com/z99wE/soloknuckle.git
 cd soloknuckle
 npm install
 npm test
