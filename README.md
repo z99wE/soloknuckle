@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/coverage-87%25%20lines-success" alt="coverage">
   <a href="./LICENSE"><img src="https://img.shields.io/npm/l/soloknuckle" alt="License: ISC"></a>
   <img src="https://img.shields.io/node/v/soloknuckle" alt="Node.js >= 20">
+  <a href="https://glama.ai/mcp/servers/z99wE/soloknuckle"><img src="https://glama.ai/mcp/servers/z99wE/soloknuckle/badges/score.svg" alt="z99wE/soloknuckle MCP server"></a>
 </p>
 
 **Every security tool tells *people* to be more careful. Soloknuckle is the one that makes the *AI writing your code* be careful — not by asking, but by handing it a veto it cannot argue with.**
