@@ -121,7 +121,7 @@ ${agentInstructions}`;
           mcpServers: {
             soloknuckle: {
               command: "npx",
-              args: ["-y", "soloknuckle-mcp"]
+              args: ["-y", "-p", "soloknuckle", "soloknuckle-mcp"]
             }
           }
         }, null, 2);

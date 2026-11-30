@@ -1,12 +1,12 @@
 {
   "name": "soloknuckle",
-  "version": "1.3.5",
+  "version": "1.3.6",
   "description": "Production hygiene CLI and local MCP server for AI-assisted development",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "soloknuckle": {
       "command": "npx",
-      "args": ["-y", "--package=soloknuckle@1.3.5", "soloknuckle-mcp"]
+      "args": ["-y", "-p", "soloknuckle", "soloknuckle-mcp"]
     }
   }
 }
