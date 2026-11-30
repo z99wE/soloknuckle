@@ -7,16 +7,16 @@
 <p align="center">
   <a href="https://github.com/z99wE/soloknuckle/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/z99wE/soloknuckle/ci.yml?branch=main&label=CI" alt="CI status"></a>
   <a href="https://www.npmjs.com/package/soloknuckle"><img src="https://img.shields.io/npm/v/soloknuckle" alt="npm version"></a>
-  <a href="https://www.npmjs.com/package/soloknuckle"><img src="https://img.shields.io/npm/dm/soloknuckle" alt="npm downloads"></a>
-  <img src="https://img.shields.io/badge/tests-511%20passing-brightgreen" alt="511 tests passing">
-  <img src="https://img.shields.io/badge/coverage-87%25%20lines-success" alt="coverage">
-  <a href="./LICENSE"><img src="https://img.shields.io/npm/l/soloknuckle" alt="License: ISC"></a>
+  <img src="https://img.shields.io/badge/tests-511%20passing-brightgreen" alt="tests: 511 passing">
+  <img src="https://img.shields.io/badge/coverage-87%25%20lines-success" alt="coverage: 87% lines">
+  <a href="./LICENSE"><img src="https://img.shields.io/npm/l/soloknuckle" alt="License"></a>
   <img src="https://img.shields.io/node/v/soloknuckle" alt="Node.js >= 20">
-  <a href="https://glama.ai/mcp/servers/z99wE/soloknuckle"><img src="https://glama.ai/mcp/servers/z99wE/soloknuckle/badges/score.svg" alt="z99wE/soloknuckle MCP server"></a>
-  [![AllMCPs Verified](https://allmcps.com/api/badge/soloknuckle)](https://allmcps.com/mcp/soloknuckle?verify=3797b6d5-947b-4eb1-95f6-abdecfc9a3ab)
-  [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/z99we/soloknuckle)
-  <a href="https://theaitoolsdir.com/product/soloknuckle?ref=badge" rel="dofollow"><img src="https://theaitoolsdir.com/badge/soloknuckle.svg" alt="Featured on TheAIToolsDir" width="182" height="46"></a>
-  <a href="https://findaifor.me/?utm_source=badge&utm_medium=referral&utm_campaign=featured" target="_blank" title="Featured on FindAIForMe"><img src="https://findaifor.me/badge/featured.svg" alt="Featured on FindAIForMe" height="54"></a>
+  <a href="https://glama.ai/mcp/servers/z99wE/soloknuckle"><img src="https://glama.ai/mcp/servers/z99wE/soloknuckle/badges/score.svg" alt="Glama MCP score"></a>
+  <a href="https://allmcps.com/mcp/soloknuckle?verify=3797b6d5-947b-4eb1-95f6-abdecfc9a3ab"><img src="https://allmcps.com/api/badge/soloknuckle" alt="AllMCPs Verified"></a>
+  <a href="https://mcpservers.org/servers/z99we/soloknuckle"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org"></a>
+  <a href="https://theaitoolsdir.com/product/soloknuckle?ref=badge" rel="dofollow"><img src="https://theaitoolsdir.com/badge/soloknuckle.svg" alt="Featured on TheAIToolsDir"></a>
+  <a href="https://findaifor.me/?utm_source=badge&utm_medium=referral&utm_campaign=featured" target="_blank" title="Featured on FindAIForMe"><img src="https://findaifor.me/badge/featured.svg" alt="Featured on FindAIForMe"></a>
+  <a href="https://www.curatedmcp.com/marketplace/soloknuckle"><img src="https://www.curatedmcp.com/api/badge/soloknuckle" alt="Listed on CuratedMCP"></a>
 </p>
 
 **Every security tool tells *people* to be more careful. Soloknuckle is the one that makes the *AI writing your code* be careful — not by asking, but by handing it a veto it cannot argue with.**
