@@ -2,6 +2,7 @@
 
 <p align="center">
   <img src="assets/soloknuckle-logo.svg" alt="SOLO KNUCKLE wordmark" width="560">
+  [![Listed on CuratedMCP](https://www.curatedmcp.com/api/badge/soloknuckle)](https://www.curatedmcp.com/marketplace/soloknuckle)
 </p>
 
 <p align="center">
