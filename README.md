@@ -185,7 +185,7 @@ Add this block to your MCP client's config (Claude Desktop → *Settings → Dev
   "mcpServers": {
     "soloknuckle": {
       "command": "npx",
-      "args": ["soloknuckle-mcp"]
+      "args": ["-y", "-p", "soloknuckle", "soloknuckle-mcp"]
     }
   }
 }
