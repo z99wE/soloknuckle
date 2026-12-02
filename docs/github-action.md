@@ -1,6 +1,6 @@
-# GitHub Action (Draft)
+# GitHub Action
 
-This is a draft for publishing Soloknuckle as a GitHub Action.
+Run Soloknuckle as a GitHub Action to gate PRs/pushes on production-hygiene checks.
 
 ## Usage
 
@@ -38,11 +38,8 @@ jobs:
     strict: 'false'
 ```
 
-## Publish checklist (before marketplace)
+## Notes
 
-- [ ] Confirm action name/branding/description
-- [ ] Add/verify LICENSE compatibility for action usage
-- [ ] Create a release tag (e.g. `v1`) and major tag strategy
-- [ ] Test action in a sample repo (PR pass/fail cases)
-- [ ] Add README “GitHub Action” section with usage
-- [ ] Publish to GitHub Marketplace (requires repo release/tag)
+- Action source: [`action.yml`](../action.yml).
+- `v1` major tag points to the latest compatible v1 release.
+- First-time GitHub Marketplace listing requires publishing the release from the GitHub web UI with the Marketplace checkbox enabled.

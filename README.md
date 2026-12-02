@@ -359,6 +359,74 @@ If the project isn't a git repository, `init` prints a warning and skips hook in
 
 ---
 
+## CI/CD Integration
+
+### GitHub Action
+
+Use the composite action to run Soloknuckle in GitHub Actions:
+
+```yaml
+name: soloknuckle
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  hygiene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: z99wE/soloknuckle@v1
+        with:
+          strict: 'true'
+          # version: '1.3.6'
+          # args: ''
+```
+
+Action source: [`action.yml`](./action.yml). See [`docs/github-action.md`](./docs/github-action.md).
+
+### GitLab CI
+
+Use the GitLab CI/CD component:
+
+```yaml
+include:
+  - component: $CI_SERVER_FQDN/z99wE/soloknuckle/soloknuckle@<version>
+    inputs:
+      stage: test
+      strict: 'true'
+```
+
+Or add a plain job:
+
+```yaml
+soloknuckle:
+  stage: test
+  image: node:20-alpine
+  script:
+    - npx --yes -p soloknuckle@latest soloknuckle check --strict
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+```
+
+Component template: [`templates/soloknuckle.yml`](./templates/soloknuckle.yml). See [`docs/gitlab-ci.md`](./docs/gitlab-ci.md).
+
+### pre-commit
+
+This repo includes a `.pre-commit-hooks.yaml` hook:
+
+```yaml
+repos:
+  - repo: https://github.com/z99wE/soloknuckle
+    rev: v1.3.6
+    hooks:
+      - id: soloknuckle
+```
+
+---
+
 ## LLM Configuration (Optional)
 
 Only needed for `audit` and `pr`. Everything else works with zero configuration.

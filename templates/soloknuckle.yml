@@ -1,0 +1,37 @@
+spec:
+  inputs:
+    stage:
+      description: 'Pipeline stage for the Soloknuckle job'
+      default: test
+    strict:
+      description: 'Fail on hard-gate violations (recommended for CI)'
+      default: 'true'
+      type: string
+    version:
+      description: 'soloknuckle npm version to run (e.g. 1.3.6 or latest)'
+      default: 'latest'
+      type: string
+    args:
+      description: 'Extra arguments passed to `soloknuckle check`'
+      default: ''
+      type: string
+---
+
+soloknuckle:
+  stage: $[[ inputs.stage ]]
+  image: node:20-alpine
+  script:
+    - |
+      set -eu
+      CMD="npx --yes -p soloknuckle@$[[ inputs.version ]] soloknuckle check"
+      if [ "$[[ inputs.strict ]]" = "true" ]; then
+        CMD="$CMD --strict"
+      fi
+      if [ -n "$[[ inputs.args ]]" ]; then
+        CMD="$CMD $[[ inputs.args ]]"
+      fi
+      echo "+ $CMD"
+      sh -c "$CMD"
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
