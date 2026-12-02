@@ -1,0 +1,8 @@
+- id: soloknuckle
+  name: soloknuckle hygiene gate
+  description: Run Soloknuckle production-hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility).
+  entry: npx --yes -p soloknuckle soloknuckle check --strict
+  language: system
+  pass_filenames: false
+  always_run: true
+  stages: [pre-commit, pre-push]
