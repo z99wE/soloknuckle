@@ -1,32 +1,29 @@
-# GitLab CI Integration (Draft)
+# GitLab CI Integration
 
-Use Soloknuckle as a GitLab CI job to gate merges on production-hygiene checks.
+Use Soloknuckle as a GitLab CI job or CI/CD component to gate merges on production-hygiene checks.
 
-## Simple job template
+## CI/CD Component
+
+Component template: [`templates/soloknuckle.yml`](../templates/soloknuckle.yml)
 
 ```yaml
-soloknuckle:
-  stage: test
-  image: node:20-alpine
-  script:
-    - npx --yes -p soloknuckle@latest soloknuckle check --strict
-  rules:
-    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
-    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+include:
+  - component: $CI_SERVER_FQDN/z99wE/soloknuckle/soloknuckle@<version>
+    inputs:
+      stage: test
+      strict: 'true'
+      # version: '1.3.6'
+      # args: ''
 ```
 
-## With npm cache
+> To use this as a GitLab CI/CD Catalog component, the project must be hosted on a GitLab instance, marked as a CI/CD Catalog project, and released with a semantic version tag. If using from GitHub, mirror the repo to GitLab first.
+
+## Plain job template
 
 ```yaml
 soloknuckle:
   stage: test
   image: node:20-alpine
-  cache:
-    key: ${CI_COMMIT_REF_SLUG}
-    paths:
-      - .npm/
-  variables:
-    npm_config_cache: "$CI_PROJECT_DIR/.npm"
   script:
     - npx --yes -p soloknuckle@latest soloknuckle check --strict
   rules:
@@ -36,11 +33,6 @@ soloknuckle:
 
 ## Notes
 
-- `--strict` enforces hard gates and exits non-zero on failure (blocks merge when required).
+- `--strict` exits non-zero on hard-gate violations (recommended for CI).
 - Pin a version for reproducibility: `soloknuckle@1.3.6`.
-- For monorepos, set `working-directory` equivalent by adding `cd <path>` before the command or using `before_script`.
-
-## Future (optional)
-
-- Package as a [GitLab CI/CD component](https://docs.gitlab.com/ee/ci/components/) for one-line `include`.
-- Emit machine-readable artifacts for GitLab security/codequality dashboards where applicable.
+- For monorepos, run the command from the target directory with `before_script: [cd <path>]`.
