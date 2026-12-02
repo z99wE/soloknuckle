@@ -17,6 +17,7 @@
   <a href="https://theaitoolsdir.com/product/soloknuckle?ref=badge" rel="dofollow"><img src="https://theaitoolsdir.com/badge/soloknuckle.svg" alt="Featured on TheAIToolsDir"></a>
   <a href="https://findaifor.me/?utm_source=badge&utm_medium=referral&utm_campaign=featured" target="_blank" title="Featured on FindAIForMe"><img src="https://findaifor.me/badge/featured.svg" alt="Featured on FindAIForMe"></a>
   <a href="https://www.curatedmcp.com/marketplace/soloknuckle"><img src="https://www.curatedmcp.com/api/badge/soloknuckle" alt="Listed on CuratedMCP"></a>
+  <a href="https://github.com/Sagargupta16/awesome-mcp-servers"><img src="https://sagargupta.online/awesome-mcp-servers/badge.svg" alt="Listed in Awesome MCP Servers"></a>
 </p>
 
 **Every security tool tells *people* to be more careful. Soloknuckle is the one that makes the *AI writing your code* be careful — not by asking, but by handing it a veto it cannot argue with.**
