@@ -1,5 +1,5 @@
 name: 'Soloknuckle Hygiene Gate'
-description: 'Run Soloknuckle production-hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships.'
+description: 'Run Soloknuckle hygiene checks: secrets, forbidden patterns, lint, typecheck, tests, a11y.'
 author: 'z99wE'
 
 branding:
