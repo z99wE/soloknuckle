@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.z99wE/soloknuckle",
+  "title": "Soloknuckle",
+  "description": "Zero-config production hygiene MCP server for AI coding agents.",
+  "repository": {
+    "url": "https://github.com/z99wE/soloknuckle",
+    "source": "github"
+  },
+  "version": "1.3.6",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "soloknuckle",
+      "version": "1.3.6",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
