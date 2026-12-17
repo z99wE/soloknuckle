@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/tests-511%20passing-brightgreen" alt="tests: 511 passing">
   <img src="https://img.shields.io/badge/coverage-87%25%20lines-success" alt="coverage: 87% lines">
   <a href="./LICENSE"><img src="https://img.shields.io/npm/l/soloknuckle" alt="License"></a>
-  <img src="https://img.shields.io/node/v/soloknuckle" alt="Node.js >= 20">
+  <img src="https://img.shields.io/node/v/soloknuckle" alt="Node.js requirement for the published npm package">
   <a href="https://glama.ai/mcp/servers/z99wE/soloknuckle"><img src="https://glama.ai/mcp/servers/z99wE/soloknuckle/badges/score.svg" alt="Glama MCP score"></a>
   <a href="https://allmcps.com/mcp/soloknuckle?verify=3797b6d5-947b-4eb1-95f6-abdecfc9a3ab"><img src="https://allmcps.com/api/badge/soloknuckle" alt="AllMCPs Verified"></a>
   <a href="https://mcpservers.org/servers/z99we/soloknuckle"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org"></a>
@@ -79,7 +79,7 @@ Linters check style. Snyk checks CVEs. Neither one protects you from failure mod
 
 ## What It Is — The Product
 
-One command. Zero config. No API key. Every check runs **locally**, on **Node.js 20+**, in under two minutes.
+One command. Zero config. No API key. Every check runs **locally**, on **supported Node.js versions**, in under two minutes.
 
 | Capability | What it means in practice | Structure |
 |---|---|---|
@@ -156,7 +156,7 @@ npx soloknuckle check
 npx soloknuckle check --strict
 ```
 
-Requires Node.js ≥ 20. No account, no API key, no config.
+Requires Node.js 22.13.0 or later in the 22.x line, or Node.js 24 or later. Node.js 24 LTS is recommended. No account, no API key, no config.
 
 **Add to CI (one line):**
 
@@ -403,7 +403,7 @@ Or add a plain job:
 ```yaml
 soloknuckle:
   stage: test
-  image: node:20-alpine
+  image: node:24-alpine
   script:
     - npx --yes -p soloknuckle@latest soloknuckle check --strict
   rules:
@@ -523,7 +523,7 @@ npm audit                # check for known vulnerabilities
 
 ### CI
 
-GitHub Actions runs on every PR: security audit, typecheck, lint, and the test matrix on Node 22 and 24. Releases are gated in CI (tests, typecheck, lint) and the binaries are attached by the release workflow; publishing to npm is a deliberate manual step that requires the owner's 2FA, so no publish credential ever lives in CI.
+GitHub Actions runs on every PR: security audit, typecheck, lint, and the test matrix on Node 22 and 24, with an additional check at the Node 22.13.0 minimum. Releases are gated in CI (tests, typecheck, lint) and the binaries are attached by the release workflow; publishing to npm is a deliberate manual step that requires the owner's 2FA, so no publish credential ever lives in CI.
 
 ### Responsible disclosure
 
@@ -695,7 +695,7 @@ Any that read files or run commands: Cursor, Claude Code, Copilot, Windsurf, Gem
 No — it runs *inside* your CI as a quality gate. Use GitHub Actions/GitLab CI for orchestration; Soloknuckle is the check that fails the build when hygiene standards aren't met.
 
 **What languages does it support?**
-Soloknuckle itself is TypeScript. Its checks are language-agnostic where possible (git hooks, secrets, commands) and TypeScript-aware where deep analysis helps. If your project runs on Node.js 20+, the CLI runs.
+Soloknuckle itself is TypeScript. Its checks are language-agnostic where possible (git hooks, secrets, commands) and TypeScript-aware where deep analysis helps. Run the CLI with a supported Node.js runtime even if your project uses a different language or Node.js version.
 
 **How is this different from ESLint or Snyk?**
 Linters check style; Snyk checks CVEs. Soloknuckle adds what neither covers: mutation testing, AI-vs-human telemetry, a destructive-command firewall, and cross-domain hard gates with exit codes your CI can enforce.

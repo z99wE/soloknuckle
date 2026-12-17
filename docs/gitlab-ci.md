@@ -23,7 +23,7 @@ include:
 ```yaml
 soloknuckle:
   stage: test
-  image: node:20-alpine
+  image: node:24-alpine
   script:
     - npx --yes -p soloknuckle@latest soloknuckle check --strict
   rules:

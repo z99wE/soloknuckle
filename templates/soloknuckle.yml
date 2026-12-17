@@ -19,7 +19,7 @@ spec:
 
 soloknuckle:
   stage: $[[ inputs.stage ]]
-  image: node:20-alpine
+  image: node:24-alpine
   script:
     - |
       set -eu

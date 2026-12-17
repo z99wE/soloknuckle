@@ -4,6 +4,8 @@ Thanks for wanting to help! Here's how to get started.
 
 ## Setup
 
+Use Node.js 22.13.0 or later in the 22.x line, or Node.js 24 LTS.
+
 ```bash
 # Clone the repo
 git clone https://github.com/soch-ship-it/soloknuckle.git
