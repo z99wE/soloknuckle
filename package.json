@@ -43,7 +43,18 @@
     "guardrails",
     "code-quality",
     "developer-tools",
-    "pi-package"
+    "pi-package",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "pre-commit",
+    "github-actions",
+    "secrets-scanning",
+    "devsecops"
   ],
   "pi": {
     "skills": [
