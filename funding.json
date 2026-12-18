@@ -1,0 +1,60 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Souvik Chakraborty",
+    "email": "neuralnamah@gmail.com",
+    "description": "Solo maintainer of SoloKnuckle, an open-source tool for developers who use coding agents.",
+    "webpageUrl": {
+      "url": "https://github.com/z99wE"
+    }
+  },
+  "projects": [
+    {
+      "guid": "soloknuckle",
+      "name": "SoloKnuckle",
+      "description": "SoloKnuckle is an ISC-licensed CLI and local MCP server. It checks commands routed through it against project policy and scans staged changes for secrets. It has 3,493 total npm downloads through December 17, 2026.",
+      "webpageUrl": {
+        "url": "https://github.com/z99wE/soloknuckle"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/z99wE/soloknuckle"
+      },
+      "licenses": [
+        "spdx:ISC"
+      ],
+      "tags": [
+        "developer-tools",
+        "security",
+        "mcp",
+        "cli"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "github-sponsors",
+        "type": "payment-provider",
+        "address": "https://github.com/sponsors/z99wE",
+        "description": "Payment method for a grant to be agreed privately with the funder."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "six-month-maintenance",
+        "status": "active",
+        "name": "Nine months of SoloKnuckle maintenance",
+        "description": "Months 1–3: publish a supported Node and coding-client matrix and add repeatable tests for command checks and secret redaction. Months 4–6: tighten npm release and dependency checks, commission an independent review and fix priority findings. Months 7–9: maintain the matrix across client updates and publish reproducible fixtures, release checks and vulnerability-reporting instructions. Budget: INR 700000 maintainer time, INR 200000 independent review, INR 100000 CI and documentation.",
+        "amount": 1000000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "github-sponsors"
+        ]
+      }
+    ]
+  }
+}
