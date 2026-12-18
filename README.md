@@ -706,6 +706,12 @@ Built for solo founders and small teams who move fast with AI and need a knuckle
 
 ---
 
+## Sponsor
+
+If Soloknuckle saves you time or catches issues before they ship, you can sponsor ongoing maintenance:
+
+- GitHub Sponsors: https://github.com/sponsors/z99wE
+
 ## License
 
 [ISC](./LICENSE) — © Soloknuckle Contributors
