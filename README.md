@@ -203,6 +203,13 @@ npm install -g soloknuckle
 # then use:  "command": "soloknuckle-mcp"
 ```
 
+Or install via Homebrew:
+
+```bash
+brew tap z99wE/tap
+brew install soloknuckle
+```
+
 And `npx soloknuckle init` auto-detects your editor and scaffolds `mcp-config.json` + `SKILL.md` for the agents you actually use — including a universal prompt that tells the agent to read `AGENTS.md` and run `npx soloknuckle check` before it finishes any task.
 
 ### The 9 tools your agent gets
