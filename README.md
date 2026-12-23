@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/z99wE/soloknuckle/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/z99wE/soloknuckle/ci.yml?branch=main&label=CI" alt="CI status"></a>
   <a href="https://www.npmjs.com/package/soloknuckle"><img src="https://img.shields.io/npm/v/soloknuckle" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/soloknuckle"><img src="https://img.shields.io/npm/dm/soloknuckle" alt="npm monthly downloads"></a>
   <img src="https://img.shields.io/badge/tests-511%20passing-brightgreen" alt="tests: 511 passing">
   <img src="https://img.shields.io/badge/coverage-87%25%20lines-success" alt="coverage: 87% lines">
   <a href="./LICENSE"><img src="https://img.shields.io/npm/l/soloknuckle" alt="License"></a>
